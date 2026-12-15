@@ -2,17 +2,9 @@
 
 ❤️ *Compassionate care through innovative technology*
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=PN5p4_dx908">
-    <img src="https://img.youtube.com/vi/PN5p4_dx908/maxresdefault.jpg"
-         alt="Watch Project Demo"
-         width="750">
-  </a>
-</p>
+- ![Untitled design (1)](https://github.com/user-attachments/assets/64e4a232-c12e-4de0-b244-83982197ee20)
 
-<div align="center">
-  <img src="https://media.giphy.com/media/LlK6rTQ1nvOs8Gfp8k/giphy.gif" alt="Pasu Pālaṇā Banner" />
-</div>
+
 
 ---
 
@@ -113,6 +105,9 @@ Add the following images in the `static/images/` folder to illustrate the projec
 *"Technology can be a force for compassion."*
 
 **Pasu Pālaṇā** demonstrates how simple tech solutions can significantly improve animal welfare. By combining the simplicity of Flask with robust database management, this project aspires to make a meaningful difference in the lives of countless animals.
+<div align="center">
+  <img src="https://media.giphy.com/media/LlK6rTQ1nvOs8Gfp8k/giphy.gif" alt="Pasu Pālaṇā Banner" />
+</div>
 
 ---
 
