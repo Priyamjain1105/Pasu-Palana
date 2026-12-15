@@ -2,6 +2,13 @@
 
 ❤️ *Compassionate care through innovative technology*
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=PN5p4_dx908">
+    <img src="https://img.youtube.com/vi/PN5p4_dx908/maxresdefault.jpg"
+         alt="Watch Project Demo"
+         width="750">
+  </a>
+</p>
 
 <div align="center">
   <img src="https://media.giphy.com/media/LlK6rTQ1nvOs8Gfp8k/giphy.gif" alt="Pasu Pālaṇā Banner" />
