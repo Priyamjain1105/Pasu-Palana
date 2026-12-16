@@ -2,7 +2,7 @@
 
 ❤️ *Compassionate care through innovative technology*
 
-- ![Untitled design (1)](https://github.com/user-attachments/assets/64e4a232-c12e-4de0-b244-83982197ee20)
+![Untitled design (1)](https://github.com/user-attachments/assets/64e4a232-c12e-4de0-b244-83982197ee20)
 
 
 
